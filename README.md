@@ -40,4 +40,4 @@ Part of the [RESPECD series](https://respecd-ws.github.io/).
 
 ## Contact
 
-Open an issue in this repository or contact the organizers directly.
+Open an issue in the [respecd-ws](https://github.com/respecd-ws) GitHub organization.

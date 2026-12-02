@@ -31,10 +31,12 @@ No proceedings papers are planned; contributions are disseminated through an ope
 
 | | |
 |---|---|
-| Date | TBD (co-located with REFSQ 2027) |
-| Venue | TBD |
+| Date | 12 April 2027 |
+| Venue | Basel, co-located with REFSQ 2027 |
 | Submission | paperless — no paper submission required |
-| Organizers | TBD |
+| Organizers | Michael Unterkalmsteiner (Blekinge Institute of Technology), Björn Regnell (Lund University) |
+
+Part of the [RESPECD series](https://respecd-ws.github.io/).
 
 ## Contact
 
